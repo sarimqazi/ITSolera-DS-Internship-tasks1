@@ -1,0 +1,20 @@
+## Problem Statement
+
+    The goal of this task is to explore and visualize the Iris dataset using Pandas, Matplotlib, and Seaborn. The task focuses on understanding the dataset’s structure and 
+applying basic visualization techniques, such as scatter plots, histograms, and box plots, to analyze feature relationships, distributions, and variability across different 
+classes.
+
+
+## Dataset Description
+
+    The Iris dataset is a classical multivariate dataset widely used for data analysis and machine learning tasks. It consists of measurements of four continuous features: 
+sepal length, sepal width, petal length, and petal width, collected from three distinct iris species. The dataset is balanced, clean, and free of missing values, 
+making it ideal for exploratory data analysis and visualization. Its simplicity and clear feature separability enable effective demonstration of relationships between variables.
+
+
+
+## Conclusion
+
+    This task focused on understanding data through visualization. By exploring the Iris dataset, we identified clear relationships between features such as sepal length and 
+petal length across different species. Histograms helped analyze data distributions, while box plots highlighted variations and potential outliers. These visual insights 
+demonstrate how exploratory data analysis (EDA) supports better understanding before applying machine learning models.

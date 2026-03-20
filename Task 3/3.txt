@@ -1,0 +1,21 @@
+## Problem Statement
+
+    The objective of this task is to develop a Linear Regression model that predicts medical insurance claim amounts based on individual demographic and lifestyle attributes. 
+Using the Medical Cost Personal dataset, the task aims to analyze feature influence, visualize key relationships, and evaluate model performance using appropriate error metrics.
+
+
+## Dataset Description
+
+    The Medical Cost Personal dataset contains information related to individuals’ health and lifestyle attributes, such as age, sex, body mass index (BMI), number of children,
+smoking status, and residential region. The target variable, insurance charges, represents the medical insurance cost incurred by each individual. The dataset includes both 
+numerical and categorical features, making it appropriate for regression modeling and feature impact analysis. It is widely used to study how personal and behavioral factors 
+influence healthcare expenses.
+
+
+
+## Conclusion
+
+    Linear Regression model was developed to predict medical insurance claim amounts based on demographic and lifestyle features. Categorical variables were appropriately 
+encoded, and relevant predictors were analyzed to understand their influence on insurance charges. Model performance was evaluated using Mean Absolute Error (MAE) and 
+Root Mean Squared Error (RMSE), indicating effective learning of underlying relationships. The analysis confirmed that attributes such as age, BMI, and smoking status 
+significantly impact insurance costs.

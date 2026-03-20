@@ -1,0 +1,20 @@
+## Problem Statement
+
+    The objective of this task is to build a classification model to predict loan default or approval using the Loan Prediction dataset. The task involves data cleaning,
+feature visualization, model training using Logistic Regression and evaluation using accuracy and confusion matrix to assess predictive performance.
+
+
+## Dataset Description
+
+    The Loan Prediction dataset includes financial and personal information of loan applicants, aimed at predicting loan default or approval status. The dataset consists of 
+features such as applicant income, co-applicant income, loan amount, loan term, credit history, education level, and marital status. The target variable indicates whether a 
+loan is approved or not. Due to the presence of missing values and categorical variables, this dataset is well-suited for demonstrating data preprocessing, exploratory analysis
+and binary classification modeling in a real-world financial context.
+
+
+
+## Conclusion
+
+    The objective of this task was to predict loan default risk using classification techniques. After handling missing values and encoding categorical features, a Logistic 
+Regression model was trained. The model achieved good accuracy, and the confusion matrix helped evaluate prediction quality. This task highlighted the importance of 
+data preprocessing and model evaluation in financial risk assessment problems.
